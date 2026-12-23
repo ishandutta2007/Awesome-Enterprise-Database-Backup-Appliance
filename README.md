@@ -116,13 +116,22 @@ Contributions are welcome! Open a Pull Request to add or update entries. Please 
 
 ## ⭐ Star History
 
-<a href="https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Database-Backup-Appliance&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Database-Backup-Appliance&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Database-Backup-Appliance&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Database-Backup-Appliance&type=Date" />
- </picture>
-</a>
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Database-Backup-Appliance&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Database-Backup-Appliance&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for checking out **Awesome Enterprise Database Backup Appliance**! 🙏
+
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new projects or updates
+- 📢 **Sharing** it with your team, DBAs, SREs, and community
+
+If you'd like to support the ongoing maintenance of this list, you can also buy me a coffee via GitHub Sponsors:
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ff69b4?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
