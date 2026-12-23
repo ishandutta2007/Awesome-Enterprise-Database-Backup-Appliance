@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Zero Data Loss Recovery Appliance (ZDLRA)](https://oracle.com)**  
-
-  Purpose-built engineered database backup appliance receiving real-time Oracle redo streams for sub-second Point-in-Time Recovery, incremental-forever backups, and continuous block validation.
-
-
-
-- **[Rubrik Security Cloud](https://rubrik.com)**  
-
-  Zero-trust data security and backup appliance platform featuring air-gapped immutable snapshots, automated database Live Mount recovery, sensitive data discovery, and ransomware rollback.
-
-
-
-- **[Cohesity DataProtect](https://cohesity.com)**  
-
-  Scale-out enterprise backup and data management platform combining global variable-length deduplication, immutable WORM vaults, and rapid multi-database recovery across hybrid clouds.
-
-
-
-- **[Veeam Data Platform](https://veeam.com)**  
-
-  Enterprise backup, replication, and disaster recovery suite supporting application-aware database backups (Oracle RMAN, SQL Server, Postgres, SAP HANA), instant VM/DB recovery, and hardened immutable repositories.
-
-
-
-- **[Commvault Cloud](https://commvault.com)**  
-
-  Unified cyber-resilience and enterprise backup platform offering continuous database log replication, air-gapped cloud vaults, and automated disaster recovery orchestration.
-
-
-
-- **[Dell PowerProtect Data Domain](https://dell.com)**  
-
-  Industry-standard deduplication backup storage appliance featuring DD Boost protocol acceleration for Oracle RMAN, SQL Server, and SAP HANA alongside immutable Cyber Recovery vaults.
-
-
-
-- **[Veritas NetBackup](https://veritas.com)**  
-
-  Enterprise-scale data protection appliance and software suite automating heterogeneous database snapshots, deduplicated storage pools, and orchestrated multi-tier disaster recovery.
-
-
-
-- **[HYCU R-Cloud](https://hycu.com)**  
-
-  Multi-cloud and SaaS data protection platform delivering application-consistent backups, one-click granular restores, and ransomware-proof storage across cloud databases and SaaS apps.
-
-
-
-- **[Druva Data Security Cloud](https://druva.com)**  
-
-  100% SaaS, cloud-native backup and cyber-resilience platform providing air-gapped database protection, global deduplication, and automated disaster recovery without on-premises hardware.
-
-
-
-- **[ExaGrid](https://exagrid.com)**  
-
-  Tiered backup storage appliance combining a fast disk-cache Landing Zone for rapid database restores with an adaptive deduplication retention tier and air-gapped Retention Time-Lock.
+| Product | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Oracle Zero Data Loss Recovery Appliance (ZDLRA)](https://oracle.com)** | Purpose-built engineered database backup appliance receiving real-time Oracle redo streams for sub-second Point-in-Time Recovery, incremental-forever backups, and continuous block validation. | ~$200,000+ (Base Rack hardware); cloud Autonomous Recovery Service from ~$few/virtualized GB/month | No free trial for physical ZDLRA hardware; cloud Autonomous Recovery Service can be tested via OCI Free Tier promotional credits |
+| **[Rubrik Security Cloud](https://rubrik.com)** | Zero-trust data security and backup appliance platform featuring air-gapped immutable snapshots, automated database Live Mount recovery, sensitive data discovery, and ransomware rollback. | ~$130/BETB/month (Foundation Edition list price, typically 3-year minimum) | No general free trial; scoped SaaS trials only (e.g., M365 capped at 500 users / 10 TB; Google Workspace capped at 10 users / 500 GB) |
+| **[Cohesity DataProtect](https://cohesity.com)** | Scale-out enterprise backup and data management platform combining global variable-length deduplication, immutable WORM vaults, and rapid multi-database recovery across hybrid clouds. | ~$29,100/year (10 BETB DPaaS baseline on AWS Marketplace) or ~$150–$500/TB/year | 30-day free trial for Cohesity DataProtect as a Service (DPaaS) |
+| **[Veeam Data Platform](https://veeam.com)** | Enterprise backup, replication, and disaster recovery suite supporting application-aware database backups (Oracle RMAN, SQL Server, Postgres, SAP HANA), instant VM/DB recovery, and hardened immutable repositories. | $1,550/year (Foundation Plan, 10-instance pack) | 30-day full-featured free trial; permanent Community Edition ($0) capped at 10 workloads |
+| **[Commvault Cloud](https://commvault.com)** | Unified cyber-resilience and enterprise backup platform offering continuous database log replication, air-gapped cloud vaults, and automated disaster recovery orchestration. | ~$58.50–$90+/TB/month (SaaS File/Object/DB); M365 from $1.70/user/month | 30-day free trial with full access (no credit card required) |
+| **[Dell PowerProtect Data Domain](https://dell.com)** | Industry-standard deduplication backup storage appliance featuring DD Boost protocol acceleration for Oracle RMAN, SQL Server, and SAP HANA alongside immutable Cyber Recovery vaults. | ~$6,500–$10,000+ (entry software/deployment); hardware appliances quoted higher | 90-day evaluation license for Data Domain Virtual Edition (DDVE) (non-production; cloud infrastructure costs apply) |
+| **[Veritas NetBackup](https://veritas.com)** | Enterprise-scale data protection appliance and software suite automating heterogeneous database snapshots, deduplicated storage pools, and orchestrated multi-tier disaster recovery. | ~$140–$380+/TB/year (negotiated capacity); SaaS Protection from $50/user/month | No self-serve free trial; PoC environments available via sales |
+| **[HYCU R-Cloud](https://hycu.com)** | Multi-cloud and SaaS data protection platform delivering application-consistent backups, one-click granular restores, and ransomware-proof storage across cloud databases and SaaS apps. | $1.20/user/month (select identity apps) or $4.00/user/month (productivity suites) | 14-day free trial (HYCU service fees waived; cloud storage/compute costs apply); 30-day trials for select integrations |
+| **[Druva Data Security Cloud](https://druva.com)** | 100% SaaS, cloud-native backup and cyber-resilience platform providing air-gapped database protection, global deduplication, and automated disaster recovery without on-premises hardware. | ~$8.00/user/month (baseline SMB/user plans) | Up to 30-day free trial for SaaS/server backup tiers |
+| **[ExaGrid](https://exagrid.com)** | Tiered backup storage appliance combining a fast disk-cache Landing Zone for rapid database restores with an adaptive deduplication retention tier and air-gapped Retention Time-Lock. | ~$21,000–$26,000+ (entry-level EX series appliance list price) | No software-only free tier; Proof-of-Concept (PoC) evaluation appliance shipped via sales |
 
 
 
