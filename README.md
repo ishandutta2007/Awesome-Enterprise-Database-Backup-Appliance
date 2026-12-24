@@ -62,48 +62,48 @@ Sorted by **Company Size (Revenue / Valuation)** descending:
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by **GitHub Stars** descending:
+Sorted by **GitHub_Stars** descending:
 
-- **[MinIO (`minio/minio` with Object Lock WORM)](https://github.com/minio/minio)** <a href="https://github.com/minio/minio/stargazers"><img src="https://img.shields.io/github/stars/minio/minio?style=social&color=white" alt="GitHub stars"></a>  
+- **[MinIO (`minio/minio` with Object Lock WORM)](https://github.com/minio/minio)** <a href="https://github.com/minio/minio/stargazers"><img src="https://img.shields.io/github/stars/minio/minio?style=social&color=white" alt="GitHub_Stars"></a>  
   High-performance, Kubernetes-native open-source S3-compatible object storage appliance supporting SEC 17a-4 compliant S3 Object Lock immutability—serving as an air-gapped ransomware-proof target for database backups.
 
-- **[Restic (`restic/restic`)](https://github.com/restic/restic)** <a href="https://github.com/restic/restic/stargazers"><img src="https://img.shields.io/github/stars/restic/restic?style=social&color=white" alt="GitHub stars"></a>  
+- **[Restic (`restic/restic`)](https://github.com/restic/restic)** <a href="https://github.com/restic/restic/stargazers"><img src="https://img.shields.io/github/stars/restic/restic?style=social&color=white" alt="GitHub_Stars"></a>  
   Fast, secure, cross-platform open-source backup program written in Go featuring content-defined chunking deduplication, authenticated encryption, and native S3/B2/Azure/GCS backend support.
 
-- **[RustFS (`rustfs/rustfs`)](https://github.com/rustfs/rustfs)** <a href="https://github.com/rustfs/rustfs/stargazers"><img src="https://img.shields.io/github/stars/rustfs/rustfs?style=social&color=white" alt="GitHub stars"></a>  
+- **[RustFS (`rustfs/rustfs`)](https://github.com/rustfs/rustfs)** <a href="https://github.com/rustfs/rustfs/stargazers"><img src="https://img.shields.io/github/stars/rustfs/rustfs?style=social&color=white" alt="GitHub_Stars"></a>  
   High-performance, distributed S3-compatible object storage system written in Rust, designed for ultra-low-latency backup targets and immutable cloud-native storage appliances.
 
-- **[Kopia (`kopia/kopia`)](https://github.com/kopia/kopia)** <a href="https://github.com/kopia/kopia/stargazers"><img src="https://img.shields.io/github/stars/kopia/kopia?style=social&color=white" alt="GitHub stars"></a>  
+- **[Kopia (`kopia/kopia`)](https://github.com/kopia/kopia)** <a href="https://github.com/kopia/kopia/stargazers"><img src="https://img.shields.io/github/stars/kopia/kopia?style=social&color=white" alt="GitHub_Stars"></a>  
   Fast, cross-platform open-source backup and snapshot tool written in Go featuring content-defined chunking deduplication, end-to-end encryption, repository server mode, and cloud object storage backends.
 
-- **[BorgBackup (`borgbackup/borg`)](https://github.com/borgbackup/borg)** <a href="https://github.com/borgbackup/borg/stargazers"><img src="https://img.shields.io/github/stars/borgbackup/borg?style=social&color=white" alt="GitHub stars"></a>  
+- **[BorgBackup (`borgbackup/borg`)](https://github.com/borgbackup/borg)** <a href="https://github.com/borgbackup/borg/stargazers"><img src="https://img.shields.io/github/stars/borgbackup/borg?style=social&color=white" alt="GitHub_Stars"></a>  
   Deduplicating archiver with authenticated encryption and compression, widely used for efficient, mountable, incremental database dump and filesystem backups.
 
-- **[Velero (`vmware-tanzu/velero`)](https://github.com/vmware-tanzu/velero)** <a href="https://github.com/vmware-tanzu/velero/stargazers"><img src="https://img.shields.io/github/stars/vmware-tanzu/velero?style=social&color=white" alt="GitHub stars"></a>  
+- **[Velero (`vmware-tanzu/velero`)](https://github.com/vmware-tanzu/velero)** <a href="https://github.com/vmware-tanzu/velero/stargazers"><img src="https://img.shields.io/github/stars/vmware-tanzu/velero?style=social&color=white" alt="GitHub_Stars"></a>  
   Industry-standard Kubernetes disaster recovery and backup orchestrator supporting cluster resource snapshots, persistent volume backups, and scheduled cross-cluster migrations.
 
-- **[pgBackRest (`pgbackrest/pgbackrest`)](https://github.com/pgbackrest/pgbackrest)** <a href="https://github.com/pgbackrest/pgbackrest/stargazers"><img src="https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white" alt="GitHub stars"></a>  
+- **[pgBackRest (`pgbackrest/pgbackrest`)](https://github.com/pgbackrest/pgbackrest)** <a href="https://github.com/pgbackrest/pgbackrest/stargazers"><img src="https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white" alt="GitHub_Stars"></a>  
   Flagship enterprise-grade open-source backup and restore system for PostgreSQL featuring multi-threaded parallel backup/restore, async WAL archiving for sub-second PITR, block-level incremental backups, and S3/Azure/GCS support.
 
-- **[WAL-G (`wal-g/wal-g`)](https://github.com/wal-g/wal-g)** <a href="https://github.com/wal-g/wal-g/stargazers"><img src="https://img.shields.io/github/stars/wal-g/wal-g?style=social&color=white" alt="GitHub stars"></a>  
+- **[WAL-G (`wal-g/wal-g`)](https://github.com/wal-g/wal-g)** <a href="https://github.com/wal-g/wal-g/stargazers"><img src="https://img.shields.io/github/stars/wal-g/wal-g?style=social&color=white" alt="GitHub_Stars"></a>  
   High-performance, cloud-native archival and restoration tool written in Go supporting continuous WAL/binlog streaming, Zstandard/LZ4 compression, delta backups, and encryption for PostgreSQL, MySQL, MongoDB, and Redis.
 
-- **[Barman (`EnterpriseDB/barman` - Backup and Recovery Manager)](https://github.com/EnterpriseDB/barman)** <a href="https://github.com/EnterpriseDB/barman/stargazers"><img src="https://img.shields.io/github/stars/EnterpriseDB/barman?style=social&color=white" alt="GitHub stars"></a>  
+- **[Barman (`EnterpriseDB/barman` - Backup and Recovery Manager)](https://github.com/EnterpriseDB/barman)** <a href="https://github.com/EnterpriseDB/barman/stargazers"><img src="https://img.shields.io/github/stars/EnterpriseDB/barman?style=social&color=white" alt="GitHub_Stars"></a>  
   Disaster-recovery appliance software written in Python for PostgreSQL enabling remote `pg_basebackup`/rsync backups, streaming WAL replication (`receive-wal`), retention policies, and Geo-Redundancy.
 
-- **[VersityGW (`versity/versitygw`)](https://github.com/versity/versitygw)** <a href="https://github.com/versity/versitygw/stargazers"><img src="https://img.shields.io/github/stars/versity/versitygw?style=social&color=white" alt="GitHub stars"></a>  
+- **[VersityGW (`versity/versitygw`)](https://github.com/versity/versitygw)** <a href="https://github.com/versity/versitygw/stargazers"><img src="https://img.shields.io/github/stars/versity/versitygw?style=social&color=white" alt="GitHub_Stars"></a>  
   High-speed open-source S3-compatible gateway written in Go that exposes POSIX filesystems and tape/archival backends as S3 object storage for enterprise backup targets.
 
-- **[Percona XtraBackup (`percona/percona-xtrabackup`)](https://github.com/percona/percona-xtrabackup)** <a href="https://github.com/percona/percona-xtrabackup/stargazers"><img src="https://img.shields.io/github/stars/percona/percona-xtrabackup?style=social&color=white" alt="GitHub stars"></a>  
+- **[Percona XtraBackup (`percona/percona-xtrabackup`)](https://github.com/percona/percona-xtrabackup)** <a href="https://github.com/percona/percona-xtrabackup/stargazers"><img src="https://img.shields.io/github/stars/percona/percona-xtrabackup?style=social&color=white" alt="GitHub_Stars"></a>  
   Industry-standard open-source hot backup utility for MySQL, Percona Server, and MariaDB performing non-blocking, physical, incremental, and compressed backups at high speed.
 
-- **[Kanister (`kanisterio/kanister`)](https://github.com/kanisterio/kanister)** <a href="https://github.com/kanisterio/kanister/stargazers"><img src="https://img.shields.io/github/stars/kanisterio/kanister?style=social&color=white" alt="GitHub stars"></a>  
+- **[Kanister (`kanisterio/kanister`)](https://github.com/kanisterio/kanister)** <a href="https://github.com/kanisterio/kanister/stargazers"><img src="https://img.shields.io/github/stars/kanisterio/kanister?style=social&color=white" alt="GitHub_Stars"></a>  
   Extensible open-source framework for application-level data management and database backup/restore workflows on Kubernetes using Blueprints.
 
-- **[Percona Backup for MongoDB (`percona/percona-backup-mongodb`)](https://github.com/percona/percona-backup-mongodb)** <a href="https://github.com/percona/percona-backup-mongodb/stargazers"><img src="https://img.shields.io/github/stars/percona/percona-backup-mongodb?style=social&color=white" alt="GitHub stars"></a>  
+- **[Percona Backup for MongoDB (`percona/percona-backup-mongodb`)](https://github.com/percona/percona-backup-mongodb)** <a href="https://github.com/percona/percona-backup-mongodb/stargazers"><img src="https://img.shields.io/github/stars/percona/percona-backup-mongodb?style=social&color=white" alt="GitHub_Stars"></a>  
   Distributed, low-impact open-source backup solution for MongoDB sharded clusters and replica sets supporting consistent physical/logical snapshots and continuous oplog Point-in-Time Recovery (PITR).
 
-- **[Proxmox Backup Server (`proxmox/proxmox-backup`)](https://github.com/proxmox/proxmox-backup)** <a href="https://github.com/proxmox/proxmox-backup/stargazers"><img src="https://img.shields.io/github/stars/proxmox/proxmox-backup?style=social&color=white" alt="GitHub stars"></a>  
+- **[Proxmox Backup Server (`proxmox/proxmox-backup`)](https://github.com/proxmox/proxmox-backup)** <a href="https://github.com/proxmox/proxmox-backup/stargazers"><img src="https://img.shields.io/github/stars/proxmox/proxmox-backup?style=social&color=white" alt="GitHub_Stars"></a>  
   Enterprise-grade open-source backup appliance written in Rust featuring chunk-based deduplication, Zstandard compression, authenticated client-side encryption, and datastore sync across remote sites.
 
 ---
@@ -137,4 +137,13 @@ If you'd like to support the ongoing maintenance of this list, you can also buy 
 
 ## ⚠️ Disclaimer
 
-Pricing, company valuations, and star counts are subject to change. Always verify current licensing terms and capabilities directly with the respective vendors or repositories.
+Pricing, company valuations, and Stars_Counts are subject to change. Always verify current licensing terms and capabilities directly with the respective vendors or repositories.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-Database-Backup-Appliance&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-Database-Backup-Appliance_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-Database-Backup-Appliance_growth.svg">
+  </picture>
+</a>
